@@ -1,6 +1,6 @@
 # Rundax
 
-Rundax is a small engineering consultancy in Vienna, Austria. We build AI agents and workflow automation for companies in the EU and the US, and put the first one into production in 30 days.
+Rundax is an engineering consultancy in Vienna, Austria. We build AI agents and workflow automation for companies in the EU and the US, and put the first one into production in 30 days.
 
 We find the workflow that costs a team the most, ship one system that fixes it and keep it running.
 
